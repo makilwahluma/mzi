@@ -1,2 +1,2 @@
-# mzi
+# mzikantu
 first repository
